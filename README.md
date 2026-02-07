@@ -6,6 +6,9 @@
 
 ---
 
+<img width="1164" height="743" alt="Screenshot 2026-02-07 at 5 29 01 AM" src="https://github.com/user-attachments/assets/333419e7-452e-4b24-803a-9f3e4f7e42b2" />
+
+
 ## What is Console?
 
 Console is a **next-generation coding agent terminal** for builders who want more than a chat box.
